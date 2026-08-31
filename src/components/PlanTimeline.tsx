@@ -43,7 +43,6 @@ export const PlanTimeline: React.FC = () => {
       title: "Head home with questionable pottery",
       description: "Studio fires and glazes the pieces (It will be ready us to pick up in a few weeks).",
       icon: <HeartHandshake className="w-4 h-4 text-clay" />,
-      tag: "Masterpieces safely secured",
     },
   ];
 
