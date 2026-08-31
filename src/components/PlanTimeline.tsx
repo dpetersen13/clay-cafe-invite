@@ -35,7 +35,7 @@ export const PlanTimeline: React.FC = () => {
     {
       time: "19:30-ish",
       title: "Food / drinks / pretend we're artists",
-      description: "Order some pizza and something to drink while admiring our handiwork.",
+      description: "Order some food and something to drink while admiring our handiwork.",
       icon: <Utensils className="w-4 h-4 text-dustyBlue" />,
     },
     {

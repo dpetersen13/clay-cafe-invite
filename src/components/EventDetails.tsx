@@ -41,7 +41,7 @@ export const EventDetails: React.FC = () => {
               Clay Café Illovo
             </h3>
             <p className="text-earth-muted text-xs sm:text-sm mt-0.5">
-              Illovo Post Office Centre, Rudd Rd, Illovo, Johannesburg
+              204 Oxford Rd, Illovo, Sandton, 2196
             </p>
             <a
               href={googleMapsUrl}
