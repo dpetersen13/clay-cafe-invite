@@ -91,7 +91,6 @@ export const EventDetails: React.FC = () => {
           </div>
         </div>
 
-        {/* The Relaxed Dress Code Note (without quotes) */}
         <div className="bg-cream/70 rounded-2xl p-4 sm:p-5 border border-cream text-center sm:text-left">
           <div className="flex items-center justify-center sm:justify-start gap-1.5 text-xs text-clay font-medium mb-1.5">
             <Sparkles className="w-3.5 h-3.5" />
@@ -101,7 +100,7 @@ export const EventDetails: React.FC = () => {
             I'll be coming straight from work, so no need to dress up. We're painting pottery, not attending the Met Gala.
           </p>
           <p className="text-earth-muted text-xs mt-2 font-sans font-normal">
-            Comfortable casual clothes are 100% ideal (and we get studio aprons!).
+            Comfortable casual clothes are 100% ideal.
           </p>
         </div>
       </motion.div>

@@ -95,8 +95,8 @@ export const PotteryPicker: React.FC<Props> = ({
     {
       id: 'questionable',
       name: 'Something questionable',
-      subtitle: 'A quirky handcrafted creature',
-      tag: 'Cheeky choice',
+      subtitle: 'Some random weird shape thing that makes no sense',
+      tag: 'idk what they have',
     },
   ];
 
@@ -116,19 +116,6 @@ export const PotteryPicker: React.FC<Props> = ({
       case 'questionable':
         return <QuestionableIllustration color={color.hex} accentColor={color.accentHex} highlight />;
     }
-  };
-
-  const getCheekyComment = () => {
-    if (selectedPottery === 'questionable') {
-      return `A majestic ${selectedColor.name.toLowerCase()} creature. Belonging directly in a modern art museum.`;
-    }
-    if (selectedPottery === 'mug') {
-      return `A custom ${selectedColor.name.toLowerCase()} mug. Morning coffee will automatically taste 20% better.`;
-    }
-    if (selectedPottery === 'bowl') {
-      return `Artisanal ${selectedColor.name.toLowerCase()} bowl. Destined for glorious snack sessions.`;
-    }
-    return `An elegant ${selectedColor.name.toLowerCase()} vase. Ready for wildflowers and great conversations.`;
   };
 
   return (
