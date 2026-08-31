@@ -15,14 +15,14 @@ export const PlanTimeline: React.FC = () => {
     {
       time: "17:30",
       title: "Arrive at Clay Café",
-      description: "Find a cozy table, grab our aprons, and soak in the studio atmosphere.",
+      description: "Find a cozy table, and soak in the studio atmosphere.",
       icon: <MapPin className="w-4 h-4 text-clay" />,
       tag: "Illovo Studio",
     },
     {
       time: "17:45-ish",
       title: "Pick something to paint",
-      description: "Browse the shelves for mugs, bowls, or something delightfully weird.",
+      description: "Browse the shelves for mugs, bowls, or something weird.",
       icon: <Sparkles className="w-4 h-4 text-ochre" />,
     },
     {
@@ -35,13 +35,13 @@ export const PlanTimeline: React.FC = () => {
     {
       time: "19:30-ish",
       title: "Food / drinks / pretend we're artists",
-      description: "Order some pizza, tapas, and drinks while admiring our artisanal handiwork.",
+      description: "Order some pizza and something to drink while admiring our handiwork.",
       icon: <Utensils className="w-4 h-4 text-dustyBlue" />,
     },
     {
       time: "20:30",
       title: "Head home with questionable pottery",
-      description: "Studio fires and glazes the pieces (ready to collect in a couple of weeks!).",
+      description: "Studio fires and glazes the pieces (It will be ready us to pick up in a few weeks).",
       icon: <HeartHandshake className="w-4 h-4 text-clay" />,
       tag: "Masterpieces safely secured",
     },
@@ -64,7 +64,7 @@ export const PlanTimeline: React.FC = () => {
           The Plan
         </h2>
         <p className="text-earth-muted text-xs sm:text-sm mt-1.5">
-          Approximately 3 hours of pure unhurried leisure.
+          Around 3ish hours of just hanging out and painting stuff.
         </p>
       </motion.div>
 
