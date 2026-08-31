@@ -1,0 +1,52 @@
+﻿@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    -webkit-tap-highlight-color: transparent;
+    touch-action: manipulation;
+  }
+  
+  body {
+    background-color: #F7F1E8;
+    color: #29231F;
+    font-family: 'Plus Jakarta Sans', Inter, -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  ::selection {
+    background-color: #F4DDD4;
+    color: #29231F;
+  }
+}
+
+/* Custom subtle grain & tactile effects */
+.paper-texture {
+  background-color: #F7F1E8;
+  background-image: radial-gradient(#29231F 0.65px, transparent 0.65px), radial-gradient(#29231F 0.65px, #F7F1E8 0.65px);
+  background-size: 26px 26px;
+  background-position: 0 0, 13px 13px;
+  background-blend-mode: soft-light;
+  opacity: 0.98;
+}
+
+/* Prevent text shifting and ensure smooth touch */
+button, a {
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+/* Custom scrollbar for desktop preview */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #F7F1E8;
+}
+::-webkit-scrollbar-thumb {
+  background: #DFE7DD;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #788B70;
+}
